@@ -1,0 +1,1 @@
+Welcome to the SoteriumOS wiki. Here you can find more technical details regarding development goals and general documentation.
